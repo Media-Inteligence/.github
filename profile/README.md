@@ -54,11 +54,3 @@ MediaIntel processes only publicly published media content and the contact infor
 > **Note:** All repositories in this organization are private and proprietary. Access is limited to MediaIntel team members.
 
 ---
-
-<div align="center">
-
-**MediaIntel** · Rruga "Xhorxh Bush", Pallati Nr. 2, Tiranë, Albania · [mediaintel.net](https://mediaintel.net)
-
-© 2026 MediaIntel. All rights reserved.
-
-</div>
